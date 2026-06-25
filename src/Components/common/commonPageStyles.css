@@ -1,0 +1,581 @@
+/* ============================================
+   Common Page Styles - Global CSS
+   Used across Bank Statement Transactions, 
+   Statement Upload, and Uploaded Statements
+   ============================================ */
+
+/* Page Heading Styles - Global for all pages */
+/* High specificity to override Material-UI Typography defaults */
+.page-heading,
+.page-heading.MuiTypography-root,
+.MuiTypography-root.page-heading,
+.MuiTypography-h5.page-heading,
+.page-heading.MuiTypography-h5,
+.MuiTypography-root.MuiTypography-h5.page-heading,
+h5.page-heading.MuiTypography-root,
+.MuiTypography-root.MuiTypography-h5.page-heading.MuiTypography-gutterBottom {
+  color: #1672DE !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.5px !important;
+  margin: 0 !important;
+  line-height: 1.2 !important;
+}
+
+/* Filter Sidebar Styles */
+.filter-sidebar {
+  width: 280px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  height: calc(100vh - 180px);
+  max-height: calc(100vh - 180px);
+  position: sticky;
+  top: 0;
+  transition: all 0.3s ease;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.filter-scrollable-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 20px;
+  position: relative;
+}
+
+.filter-scrollable-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.filter-scrollable-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.filter-scrollable-content::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.filter-scrollable-content::-webkit-scrollbar-thumb:hover {
+  background: #f5f5f5;
+}
+
+.filter-buttons-container {
+  padding: 20px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  flex-shrink: 0;
+}
+
+.filter-section {
+  margin-bottom: 24px;
+}
+
+.filter-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-header {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1672DE;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.filter-subtitle {
+  color: #666;
+  font-size: 12px;
+}
+
+/* Filter Input Styles */
+.filter-search-input {
+  margin-bottom: 8px;
+}
+
+.filter-search-input .MuiOutlinedInput-root {
+  border-radius: 4px;
+}
+
+.filter-search-input .MuiOutlinedInput-root fieldset {
+  border-color: #d0d0d0;
+}
+
+.filter-search-input .MuiOutlinedInput-root:hover fieldset {
+  border-color: #999;
+}
+
+.filter-search-input .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #1672DE;
+}
+
+.filter-clear-link {
+  font-size: 13px;
+  color: #000;
+  cursor: pointer;
+  margin-bottom: 8px;
+  text-decoration: underline;
+}
+
+.filter-checkbox-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.filter-checkbox-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.filter-checkbox-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.filter-checkbox-list::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.filter-checkbox-item {
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.filter-checkbox-item .MuiCheckbox-root {
+  color: #1672DE;
+  padding: 4px 9px;
+}
+
+.filter-checkbox-item .MuiCheckbox-root.Mui-checked {
+  color: #1672DE;
+}
+
+.filter-checkbox-label {
+  font-size: 14px;
+  color: #000;
+}
+
+.filter-checkbox-label.selected {
+  font-weight: 600;
+}
+
+/* Filter Button Styles */
+.filter-button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-apply-button {
+  background-color: #1672DE;
+  color: white;
+  width: 100%;
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(22, 114, 222, 0.2);
+}
+
+.filter-apply-button:hover {
+  background-color: #1565c0;
+}
+
+.filter-clear-button {
+  background-color: transparent;
+  color: #1672DE;
+  border: 1px solid #1672DE;
+  width: 100%;
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.filter-clear-button:hover {
+  background-color: rgba(22, 114, 222, 0.05);
+}
+
+/* Filter Toggle Button */
+.filter-toggle-button {
+  color: #1672DE;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 8px;
+  transition: all 0.3s ease;
+}
+
+.filter-toggle-button:hover {
+  background-color: rgba(22, 114, 222, 0.1);
+  border-color: #1672DE;
+}
+
+/* Main Content Area */
+.main-content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+  height: calc(100vh - 180px);
+  max-height: calc(100vh - 180px);
+  overflow: hidden;
+}
+
+/* Page Header Container */
+.page-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Divider Styles */
+.filter-divider {
+  margin: 20px 0;
+  border-color: #e0e0e0;
+}
+
+/* Date Range Picker Styles - Blue Theme */
+.filter-section .customDateRangeContainer {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 100% !important;
+  padding: 4px 0 !important;
+  box-sizing: border-box !important;
+}
+
+.filter-section .customDateRangeInputContainer {
+  width: 100% !important;
+  position: relative !important;
+}
+
+.filter-section .customDateRangeInput {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 1px solid #d0d0d0 !important;
+  border-radius: 6px !important;
+  padding: 10px 35px 10px 12px !important;
+  font-size: 14px !important;
+  color: #333 !important;
+  box-sizing: border-box !important;
+  background-color: #ffffff !important;
+  transition: all 0.3s ease !important;
+  height: auto !important;
+  min-height: 40px !important;
+}
+
+.filter-section .customDateRangeInput:focus {
+  border-color: #1672DE !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(22, 114, 222, 0.1) !important;
+}
+
+.filter-section .customDateRangeInput:hover {
+  border-color: #999 !important;
+}
+
+.filter-section .customDateRangeInput::placeholder {
+  color: #999 !important;
+  font-size: 14px !important;
+}
+
+.filter-section .customDateRangeIcon {
+  color: #1672DE !important;
+  right: 10px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.filter-section .customDateRangeCard {
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+  overflow: hidden !important;
+  background: white !important;
+  padding: 8px !important;
+  margin-top: 8px !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+}
+
+.filter-section .customDateRangeCard .rdrDateRangePickerWrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.filter-section .customDateRangeCard .rdrCalendarWrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.filter-section .customDateRangeCard .rdrMonth {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 8px 4px !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+.filter-section .customDateRangeCard .rdrDays {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+
+.filter-section .customDateRangeCard .rdrWeekDays {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+}
+
+.filter-section .customDateRangeCard .rdrDay {
+  flex: 1 1 calc(100% / 7) !important;
+  max-width: calc(100% / 7) !important;
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Blue Theme for Calendar - Complete Styling */
+.filter-section .rdrCalendarWrapper {
+  background-color: white !important;
+  color: #1672DE !important;
+  border-radius: 8px !important;
+  padding: 8px !important;
+}
+
+.filter-section .rdrMonth {
+  padding: 8px !important;
+}
+
+.filter-section .rdrMonthAndYearWrapper {
+  background-color: #f8f9fa !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  margin-bottom: 8px !important;
+}
+
+.filter-section .rdrMonthAndYearPickers {
+  color: #1672DE !important;
+}
+
+.filter-section .rdrMonthAndYearPickers select {
+  color: #1672DE !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  border: 1px solid transparent !important;
+  background-color: white !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.filter-section .rdrMonthAndYearPickers select:hover {
+  color: #1565c0 !important;
+  border-color: #1672DE !important;
+  background-color: rgba(22, 114, 222, 0.05) !important;
+}
+
+.filter-section .rdrWeekDays {
+  padding: 8px 0 !important;
+}
+
+.filter-section .rdrWeekDay {
+  color: #666 !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+}
+
+.filter-section .rdrDays {
+  padding: 4px 0 !important;
+}
+
+.filter-section .rdrDay {
+  border-radius: 6px !important;
+  margin: 2px !important;
+  transition: all 0.2s ease !important;
+}
+
+.filter-section .rdrDayNumber {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+
+.filter-section .rdrDay .rdrInRange {
+  background-color: rgba(22, 114, 222, 0.1) !important;
+  color: #1672DE !important;
+}
+
+.filter-section .rdrDay .rdrStartEdge {
+  background-color: #1672DE !important;
+  color: white !important;
+  border-radius: 6px 0 0 6px !important;
+  font-weight: 600 !important;
+}
+
+.filter-section .rdrDay .rdrEndEdge {
+  background-color: #1672DE !important;
+  color: white !important;
+  border-radius: 0 6px 6px 0 !important;
+  font-weight: 600 !important;
+}
+
+.filter-section .rdrDay.rdrDayStartOfMonth .rdrStartEdge,
+.filter-section .rdrDay.rdrDayEndOfMonth .rdrEndEdge {
+  border-radius: 6px !important;
+}
+
+.filter-section .rdrDay:hover .rdrDayNumber span {
+  background-color: rgba(22, 114, 222, 0.15) !important;
+  border-radius: 6px !important;
+  color: #1672DE !important;
+  font-weight: 600 !important;
+}
+
+.filter-section .rdrDay.rdrDayHovered .rdrDayNumber span {
+  background-color: rgba(22, 114, 222, 0.2) !important;
+}
+
+.filter-section .rdrDayInPreview {
+  border-bottom: 2px solid #1672DE !important;
+  border-top: 2px solid #1672DE !important;
+  background-color: rgba(22, 114, 222, 0.08) !important;
+}
+
+.filter-section .rdrDayStartPreview {
+  border-left: 2px solid #1672DE !important;
+  border-radius: 6px 0 0 6px !important;
+}
+
+.filter-section .rdrDayEndPreview {
+  border-right: 2px solid #1672DE !important;
+  border-radius: 0 6px 6px 0 !important;
+}
+
+.filter-section .rdrDayToday .rdrDayNumber span {
+  font-weight: 700 !important;
+  color: #1672DE !important;
+}
+
+.filter-section .rdrDayToday .rdrDayNumber span:after {
+  background: #1672DE !important;
+  width: 4px !important;
+  height: 4px !important;
+  border-radius: 50% !important;
+  bottom: 2px !important;
+}
+
+.filter-section .rdrDayDisabled {
+  background-color: #f5f5f5 !important;
+  color: #ccc !important;
+  cursor: not-allowed !important;
+}
+
+.filter-section .rdrDayDisabled .rdrDayNumber span {
+  color: #ccc !important;
+}
+
+/* Navigation Buttons */
+.filter-section .rdrNextPrevButton {
+  background-color: transparent !important;
+  border-radius: 6px !important;
+  width: 32px !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.2s ease !important;
+}
+
+.filter-section .rdrNextPrevButton:hover {
+  background-color: rgba(22, 114, 222, 0.1) !important;
+}
+
+.filter-section .rdrPprevButton i {
+  border-color: transparent #1672DE transparent transparent !important;
+  border-width: 6px 8px 6px 6px !important;
+}
+
+.filter-section .rdrNextButton i {
+  border-color: transparent transparent transparent #1672DE !important;
+  border-width: 6px 6px 6px 8px !important;
+}
+
+.filter-section .disableNext .rdrNextButton i {
+  border-color: transparent transparent transparent #ccc !important;
+}
+
+/* Action Buttons */
+.filter-section .options-btn,
+.filter-section .transparent-btn {
+  color: #1672DE !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  padding: 6px 12px !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+  background-color: transparent !important;
+}
+
+.filter-section .options-btn:hover,
+.filter-section .transparent-btn:hover {
+  color: #1565c0 !important;
+  background-color: rgba(22, 114, 222, 0.1) !important;
+}
+
+.filter-section .transparent-btn {
+  margin: 8px 12px !important;
+  text-decoration: none !important;
+}
+
+/* Calendar Container Improvements */
+.filter-section .rdrDateRangePickerWrapper {
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+.filter-section .rdrDefinedRangesWrapper {
+  border-right: 1px solid #e0e0e0 !important;
+}
+
+/* Global MUI Autocomplete Blue Theme - Override any orange/yellow colors */
+.MuiAutocomplete-listbox .MuiAutocomplete-option:hover {
+  background-color: rgba(22, 114, 222, 0.1) !important;
+}
+
+.MuiAutocomplete-listbox .MuiAutocomplete-option[aria-selected="true"] {
+  background-color: rgba(22, 114, 222, 0.15) !important;
+}
+
+.MuiAutocomplete-listbox .MuiAutocomplete-option[aria-selected="true"].Mui-focused {
+  background-color: rgba(22, 114, 222, 0.2) !important;
+}
+
+.MuiAutocomplete-listbox .MuiAutocomplete-option.Mui-focused {
+  background-color: rgba(22, 114, 222, 0.1) !important;
+}
+
