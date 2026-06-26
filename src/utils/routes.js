@@ -10,6 +10,7 @@ const ROUTES = {
   AUMEU: "/Administration/User-Maintenance/Edit-User",
   AUMVU: "/Administration/User-Maintenance/View-User",
   UPC: "/Administration/User-Permissions",
+  EMAIL: "/Credit-Control/email/",
 };
 
 export default ROUTES;

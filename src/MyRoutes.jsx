@@ -7,6 +7,7 @@ import ManageUser from "./containers/administration/userMaintainance/manageUser"
 import FileManagement from "./Components/FileManagement/FileManagement";
 import WorkflowContainer from "./Components/AdministrationWorkflow/Workflow";
 import UserPermissionContainer from "./Components/UserPermissionContainer/UserPermissionContainer";
+import EmailContainer from "./Components/Email/EmailContainer";
 import PublicRoutes from "./PublicRoutes.jsx";
 import PrivateRoutes from "./PrivateRoutes.jsx";
 
@@ -23,6 +24,10 @@ const MyRoutes = () => {
         <Route
           path={ROUTES.DOCUMENT_REPOSITORY}
           element={<FileManagement />}
+        />
+        <Route
+          path={ROUTES.EMAIL}
+          element={<EmailContainer />}
         />
         <Route
           path={ROUTES.FILE_MANAGEMENT}

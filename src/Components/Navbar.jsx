@@ -101,6 +101,12 @@ export default function Navbar() {
           >
             Document
           </NavLink>
+          <NavLink
+            to={ROUTES.EMAIL}
+            className={`navLink ${isActive("/credit-control/email") ? "activeLinkStyle" : ""}`}
+          >
+            Email
+          </NavLink>
           <div
             onClick={handleAdministrationMenuClick}
             className={`navLink administrationDropdown ${isActive("/administration") ? "activeLinkStyle" : ""}`}
