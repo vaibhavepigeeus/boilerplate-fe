@@ -55,12 +55,6 @@
   },
   "scripts": {
     "start": "env-cmd -f .env.dev react-scripts start",
-    "build-demo": "env-cmd -f .env.dev react-scripts build",
-    "build-sit": "env-cmd -f .env.dev react-scripts build",
-    "build-uat": "env-cmd -f .env.uat react-scripts build",
-    "build-uat2": "env-cmd -f .env.uat2 react-scripts build",
-    "build-preprod": "env-cmd -f .env.preprod react-scripts build",
-    "build-prod": "env-cmd -f .env.prod react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
